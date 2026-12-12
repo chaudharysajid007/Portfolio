@@ -8,7 +8,7 @@
 
 Medical Laboratory Technology student at NIH Islamabad 🏥 and MERN full stack developer 💻
 
-🔗 **Live:** [sajid-mansoor.vercel.app](https://sajid-mansoor.vercel.app)
+🔗 **Live:** [chaudharysajid007.vercel.app](https://chaudharysajid007.vercel.app)
 
 </div>
 
