@@ -14,7 +14,7 @@ export const profile = {
   ],
   tagline:
     "Medical Lab Technology student who builds full stack web apps, including a Laboratory Information System that runs the real lab workflow from patient order to approved PDF report.",
-  location: "Islamabad, Pakistan",
+  location: "Rawalpindi, Pakistan",
   email: "chaudharysajid007@gmail.com",
   resume: "/resume.pdf", // put resume.pdf inside the public folder
   photo: "/sajid.jpg", // your photo inside the public folder
