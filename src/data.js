@@ -72,6 +72,16 @@ export const skills = [
       { name: "Kotlin (learning)", icon: "kotlin" },
     ],
   },
+  {
+    group: "Security (own systems & labs)",
+    items: [
+      { name: "Web App Testing", icon: "shield" },
+      { name: "Android APK / DEX / smali", icon: "android" },
+      { name: "LAN / WAN", icon: "network" },
+      { name: "TCP/IP", icon: "network" },
+      { name: "NAT & Port Forwarding", icon: "network" },
+    ],
+  },
 ];
 
 // category must be one of: "Full Stack", "Frontend", "Backend"

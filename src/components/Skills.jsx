@@ -2,10 +2,10 @@ import { motion } from "framer-motion";
 import {
   SiReact, SiJavascript, SiHtml5, SiCss, SiTailwindcss, SiBootstrap, SiPwa,
   SiNodedotjs, SiExpress, SiJsonwebtokens, SiMongodb, SiMongoose, SiMysql,
-  SiVercel, SiGit, SiPython, SiKotlin,
+  SiVercel, SiGit, SiPython, SiKotlin, SiAndroid,
 } from "react-icons/si";
 import { TbApi } from "react-icons/tb";
-import { FiCloud, FiCode } from "react-icons/fi";
+import { FiCloud, FiCode, FiShield, FiGlobe } from "react-icons/fi";
 import Reveal, { SectionTitle } from "./Reveal";
 import { skills } from "../data";
 
@@ -15,6 +15,7 @@ const icons = {
   bootstrap: SiBootstrap, pwa: SiPwa, node: SiNodedotjs, express: SiExpress, api: TbApi,
   jwt: SiJsonwebtokens, mongo: SiMongodb, mongoose: SiMongoose, sql: SiMysql,
   vercel: SiVercel, cloud: FiCloud, git: SiGit, python: SiPython, kotlin: SiKotlin,
+  shield: FiShield, android: SiAndroid, network: FiGlobe,
 };
 
 export default function Skills() {

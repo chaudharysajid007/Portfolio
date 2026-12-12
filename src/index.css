@@ -141,6 +141,7 @@ section { padding: 110px 0; position: relative; }
 /* ============ SKILLS ============ */
 .skills-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
 .skill-group { padding: 28px; height: 100%; }
+.skills-grid > *:last-child:nth-child(3n+1) { grid-column: 1 / -1; }
 .skill-group h3 { margin-bottom: 20px; font-size: 1.15rem; }
 .chips { display: flex; flex-wrap: wrap; gap: 10px; }
 .chip {
