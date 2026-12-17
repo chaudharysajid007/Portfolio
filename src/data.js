@@ -28,8 +28,8 @@ export const about = {
   ],
   // Only real numbers here. Recruiters check.
   stats: [
-    { value: "15 months", label: "Lab internship at NIH" },
-    { value: "4", label: "User roles in Hospital LIMS" },
+    { value: "15", label: "Months of lab internship at NIH" },
+    { value: "3", label: "User roles in Hospital LIMS" },
     { value: "2020", label: "Building for clients since" },
   ],
 };
@@ -103,7 +103,7 @@ export const projects = [
     category: "Full Stack",
     tags: ["React", "Node", "Express", "MongoDB", "JWT", "PDFKit"],
     highlights: [
-      "Four roles (receptionist, technician, Super Admin, owner) with JWT access control",
+      "Three roles (receptionist, technician, Super Admin) plus a protected owner account, with JWT access control",
       "Stops stale or double saves when two people work on the same result",
       "Every reject or amendment creates a new report version with an audit trail",
       "Critical values flagged, with separate normal ranges for children",
