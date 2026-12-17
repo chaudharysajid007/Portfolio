@@ -21,7 +21,6 @@ A dark, animated, fully responsive personal portfolio built from scratch with Re
 ## 🎇 Features
 
 - 🌠 **Animated starfield**: twinkling silver stars, shooting stars and a 3D depth effect that follows the mouse
-- ⏳ **Intro loader**: logo spin-in with a 0 to 100% progress bar and a slide-up reveal
 - ⌨️ **Typing hero**: job titles that type and delete themselves in a loop
 - 🌀 **Photo with a spinning glow ring** and floating badges
 - 🃏 **3D tilt project cards** with live demo and code buttons

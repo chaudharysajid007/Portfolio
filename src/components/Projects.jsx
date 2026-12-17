@@ -87,6 +87,13 @@ export default function Projects() {
                   <div className="project-body">
                     <h3>{p.title}</h3>
                     <p>{p.description}</p>
+                    {p.highlights?.length > 0 && (
+                      <ul className="project-highlights">
+                        {p.highlights.map((h) => (
+                          <li key={h}>{h}</li>
+                        ))}
+                      </ul>
+                    )}
                     <div className="tags">
                       {p.tags.map((t) => (
                         <span key={t} className="mono">{t}</span>

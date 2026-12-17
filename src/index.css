@@ -167,8 +167,10 @@ section { padding: 110px 0; position: relative; }
 }
 .project-body { padding: 24px; display: flex; flex-direction: column; flex: 1; }
 .project-body h3 { font-size: 1.25rem; margin-bottom: 8px; }
-.project-body p { color: var(--muted); font-size: .97rem; flex: 1; }
-.tags { display: flex; flex-wrap: wrap; gap: 7px; margin: 16px 0 18px; }
+.project-body p { color: var(--muted); font-size: .97rem; }
+.project-highlights { margin: 12px 0 0; padding-left: 18px; color: var(--muted); font-size: .9rem; }
+.project-highlights li { margin: 4px 0; }
+.tags { display: flex; flex-wrap: wrap; gap: 7px; margin: auto 0 18px; padding-top: 16px; }
 .tags span { font-size: .75rem; padding: 4px 10px; border-radius: 7px; background: rgba(0,224,184,.09); color: var(--accent-2); }
 .project-links { display: flex; flex-wrap: wrap; gap: 12px; }
 .project-links a { padding: 10px 16px; font-size: .92rem; }
@@ -217,19 +219,6 @@ footer .container { display: flex; flex-wrap: wrap; justify-content: space-betwe
   border: 0; background: var(--grad); color: #0a0a12; font-size: 1.3rem; display: grid; place-items: center;
   cursor: pointer; box-shadow: 0 10px 30px -10px rgba(124,92,255,.8);
 }
-
-/* ============ LOADER ============ */
-.loader {
-  position: fixed; inset: 0; z-index: 200; background: var(--bg);
-  display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 22px;
-}
-.loader-logo {
-  width: 84px; height: 84px; border-radius: 22px; background: var(--grad); color: #0a0a12;
-  display: grid; place-items: center; font-size: 2rem; font-weight: 700; box-shadow: 0 0 60px rgba(124,92,255,.6);
-}
-.loader-bar { width: 200px; height: 3px; background: var(--border); border-radius: 3px; overflow: hidden; }
-.loader-bar span { display: block; height: 100%; background: var(--grad); }
-.loader-count { color: var(--muted); font-size: .9rem; }
 
 /* ============ PHONE & TABLET ============ */
 @media (max-width: 960px) {

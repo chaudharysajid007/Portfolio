@@ -5,7 +5,7 @@ import {
   SiVercel, SiGit, SiPython, SiKotlin, SiAndroid,
 } from "react-icons/si";
 import { TbApi } from "react-icons/tb";
-import { FiCloud, FiCode, FiShield, FiGlobe } from "react-icons/fi";
+import { FiCloud, FiCode, FiShield, FiGlobe, FiDroplet, FiActivity } from "react-icons/fi";
 import Reveal, { SectionTitle } from "./Reveal";
 import { skills } from "../data";
 
@@ -15,7 +15,7 @@ const icons = {
   bootstrap: SiBootstrap, pwa: SiPwa, node: SiNodedotjs, express: SiExpress, api: TbApi,
   jwt: SiJsonwebtokens, mongo: SiMongodb, mongoose: SiMongoose, sql: SiMysql,
   vercel: SiVercel, cloud: FiCloud, git: SiGit, python: SiPython, kotlin: SiKotlin,
-  shield: FiShield, android: SiAndroid, network: FiGlobe,
+  shield: FiShield, android: SiAndroid, network: FiGlobe, lab: FiDroplet, pulse: FiActivity,
 };
 
 export default function Skills() {
